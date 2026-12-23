@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Breaking changes within the 0.x line are called out explicitly.
 
+## Fork notes
+
+### 2026-11-17
+
+- Remove GitHub Actions workflows from this learning fork. Checks run locally. What this fork can do: [FEATURES.md](FEATURES.md).
+
 ## [0.2.5] — 2026-05-11
 
 ### Added
